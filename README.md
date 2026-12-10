@@ -6,7 +6,7 @@ Aplicação web para montar cinco times de futebol a partir dos capitães, dos j
 https://sorteiodetimerachamisericordia.netlify.app/
 
 Aplicação web local para organizar uma rodada de futebol entre cinco times. O sistema permite cadastrar capitães e jogadores, definir o nível de cada participante e escolher entre uma montagem manual ou uma distribuição automática equilibrada.
->>>>>>> 56ab56508514275abbf6bbe6f5dd07de2ce43eef
+>>>>>>> 
 
 O sistema oferece duas formas de montagem:
 
